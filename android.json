@@ -1,7 +1,7 @@
 {
- "code": 25,
- "name": "1.1.0 (25)",
- "sha256": "99c9875bcff9daa33b4b2fc92b7b4d9299e88c7d6e254f083471686e231f85a3",
- "vi": "Biểu tượng mới. App tự báo khi có bản mới và cập nhật bằng một lần chạm.",
- "en": "New icon. The app now tells you about updates and installs them with one tap."
+ "code": 30,
+ "name": "1.2.0 (30)",
+ "sha256": "fe5f63e4b69c2b0edf3c373ca69f3b9ba85869e59f6c59f4b21e18fdc277e7fa",
+ "vi": "Khi bạn nói xong, một dải lụa bay từ nút nói vào ô chat. Tắt được trong Cài đặt.",
+ "en": "When you finish talking, a silk ribbon flies from the talk button into the text box. You can turn it off in Settings."
 }
